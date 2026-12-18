@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 
-import { execFileSync } from 'node:child_process';
+import { createReleaseCommand } from '../../searsuite/scripts/create-release-command.mjs';
+
 import { mkdtempSync, readFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
@@ -12,21 +13,8 @@ if (process.argv.length > (dryRun ? 3 : 2)) {
   throw new Error('Usage: node scripts/stage-npm-release.mjs [--dry-run]');
 }
 
-function command(binary, args, options = {}) {
-  try {
-    return execFileSync(binary, args, {
-      cwd: options.cwd ?? root,
-      encoding: 'utf8',
-      maxBuffer: 16 * 1024 * 1024,
-      stdio: ['ignore', 'pipe', 'pipe'],
-    }).trim();
-  } catch (error) {
-    if (options.allowFailure) {
-      return { code: error.status, output: `${error.stdout ?? ''}\n${error.stderr ?? ''}` };
-    }
-    throw new Error(`${binary} ${args.join(' ')} failed:\n${error.stderr ?? error.message}`);
-  }
-}
+const command = createReleaseCommand(root);
+
 
 function main() {
   const manifest = JSON.parse(readFileSync(join(root, 'package.json'), 'utf8'));

@@ -12,7 +12,7 @@ Versions in `package.json` describe the current source baseline; they do not by 
 - Before a release, a maintainer chooses the next version, updates affected manifests and dependency ranges, moves the relevant changelog entries into a dated version section, runs the repository checks, and tags the release. No release is automatic.
 - After 1.0.0, follow SemVer: major for incompatible public API changes, minor for backward-compatible features, patch for backward-compatible fixes. Before 1.0.0, read each changelog entry for compatibility impact.
 - A release is supported only while its declared dependency and runtime ranges remain satisfied; maintenance of older releases is handled case by case.
-- Run `npm ci` and `npm run release:stage:plan` to build and inspect the package without uploading it. Run `npm run release:stage` to build, audit, and stage only `@searsuite/sear-components`; rerunning it skips an identical staged or published version. Review the staged tarball, then approve it on npmjs.com with two-factor authentication. Staging alone does not make the package version installable.
+- With the public [SearSuite core repository](https://github.com/SearSuite/searsuite) checked out alongside this repository as `searsuite/`, run `npm ci` and `npm run release:stage:plan` to build and inspect the package without uploading it. Run `npm run release:stage` to build, audit, and stage only `@searsuite/sear-components`; rerunning it skips an identical staged or published version. Review the staged tarball, then approve it on npmjs.com with two-factor authentication. Staging alone does not make the package version installable.
 
 ## Compatibility
 
