@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.0.5
+
+- Expose tree-shakeable named icon definitions and category entry points.
+
 ## 0.0.4 — 2026-12-03
 
 - Add workspace layout, editable content, and form controls.
