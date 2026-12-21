@@ -1,5 +1,5 @@
 import { createElement, type SVGProps } from 'react';
-import type { IconDefinition } from './strokeIcons.js';
+import type { IconDefinition } from './IconDefinition.js';
 
 export type IconArtworkProps = Omit<SVGProps<SVGSVGElement>, 'children' | 'name'> & {
   definition: IconDefinition;

@@ -67,7 +67,24 @@ The Overview is at `http://localhost:5181/` (also available at `/components`). T
 
 ## Icon catalog
 
-`Icon` includes the 2,490 stroke icons from `Stroke.svg`. The source is a flattened SVG sheet without individual icon names, so each ID combines its visual category and position (for example, `arrows-001`). Browse all 27 categories in the component gallery at `/components/icon`.
+The library includes the 2,490 stroke icons from `Stroke.svg`. The source is a flattened SVG sheet without individual icon names, so each ID combines its visual category and position (for example, `arrows-001`). Browse all 27 categories in the component gallery at `/components/icon`.
+
+Import individual icon definitions by their camel-cased IDs to let bundlers include only the artwork you use.
+
+```tsx
+import { IconArtwork, arrows001 } from '@searsuite/sear-components/icons';
+
+<IconArtwork definition={arrows001} size={20} aria-label="Arrow" />
+```
+
+Category entry points also support importing a specific category directly, including in applications that use native ES modules.
+
+```tsx
+import { IconArtwork } from '@searsuite/sear-components/icon-artwork';
+import { arrows001 } from '@searsuite/sear-components/icons/arrows';
+```
+
+For a gallery or a picker that looks up arbitrary icons by name, use the complete catalog.
 
 ```tsx
 import { Icon, iconGroups } from '@searsuite/sear-components';
@@ -75,7 +92,7 @@ import { Icon, iconGroups } from '@searsuite/sear-components';
 <Icon name="arrows-001" size={20} aria-label="Arrow" />
 ```
 
-`iconGroups` lists every category and its IDs. Icons inherit `currentColor`; unlabeled icons are hidden from assistive technology.
+`iconGroups` lists every category and its IDs. Both renderers inherit `currentColor`; unlabeled icons are hidden from assistive technology.
 
 ## Repository
 

@@ -283,7 +283,7 @@ export function ComponentGallery({ componentId }: { componentId?: string }) {
       id: 'import',
       title: 'Import',
       content: <pre><code>{selected.name === 'Icon'
-        ? "import { Icon } from '@searsuite/sear-components';\n\n<Icon name=\"arrows-001\" size={20} />"
+        ? "import { IconArtwork, arrows001 } from '@searsuite/sear-components/icons';\n\n<IconArtwork definition={arrows001} size={20} />"
         : `import { ${selected.name} } from '@searsuite/sear-components';`}</code></pre>,
     },
   ] : componentId ? [] : [

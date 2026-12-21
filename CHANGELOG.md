@@ -13,6 +13,7 @@ Changes intended for users of this repository are recorded here. See [Versioning
 
 ## Unreleased
 
+- Added tree-shakeable named icon definitions and category entry points to `@searsuite/sear-components`, with the shared SVG renderer and the existing name-based catalog API.
 - Added package repository, issue tracker, and runtime metadata.
 - Added contribution, support, and community guidance.
 

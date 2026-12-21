@@ -19,6 +19,8 @@ export { GroupToggle, type GroupToggleProps } from './GroupToggle.js';
 export { Header, type HeaderProps } from './Header.js';
 export { IconButton, type IconButtonProps } from './IconButton.js';
 export { Icon, type IconProps } from './Icon.js';
+export { IconArtwork, type IconArtworkProps } from './IconArtwork.js';
+export type { IconDefinition, IconShape } from './IconDefinition.js';
 export { iconGroups, iconNames, type IconName } from './strokeIcons.js';
 export { Keycap, type KeycapProps } from './Keycap.js';
 export { Link, type LinkProps } from './Link.js';

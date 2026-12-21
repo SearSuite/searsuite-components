@@ -20,6 +20,7 @@ export { GroupToggle } from './GroupToggle.js';
 export { Header } from './Header.js';
 export { IconButton } from './IconButton.js';
 export { Icon } from './Icon.js';
+export { IconArtwork } from './IconArtwork.js';
 export { iconGroups, iconNames } from './strokeIcons.js';
 export { Keycap } from './Keycap.js';
 export { Link } from './Link.js';
