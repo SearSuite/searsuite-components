@@ -1,6 +1,6 @@
 {
   "name": "@searsuite/sear-components",
-  "version": "0.0.5",
+  "version": "0.0.6",
   "license": "GPL-3.0-or-later",
   "description": "Composable, SSR-compatible React components for SearSuite documentation",
   "type": "module",

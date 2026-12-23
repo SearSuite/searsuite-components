@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.0.6 — 2026-12-23
+
+- Refresh the copyright notice.
+
 ## 0.0.5
 
 - Expose tree-shakeable named icon definitions and category entry points.
